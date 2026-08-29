@@ -1,6 +1,6 @@
 ---
 name: sansan-content
-version: 1.1.0
+version: 1.1.1
 description: 内容发布前的诊断工具。用户已有初稿或内容计划，需要检查能不能发、哪里要改时使用。不负责从零写内容。
 ---
 
@@ -384,3 +384,10 @@ AI 写的内容被限流不是 AI 的问题，是用 AI 的人对文字没有洁
 ---
 
 完成当前任务后直接结束。
+
+## 作者与支持
+
+- 作者：sansan（[GitHub 主页](https://github.com/sansan19900801)）
+- 如需加入付费答疑群，可扫码或打开[答疑群说明](https://mp.weixin.qq.com/s/3wporFEz1cGNWslmZsgPKw)
+
+![付费答疑群二维码](https://raw.githubusercontent.com/sansan19900801/sansan-content/main/assets/support-qr.jpg)
